@@ -1,0 +1,70 @@
+
+.profile-img {
+width: 250px;       
+    height: 250px;      
+    border-radius: 0%;  
+    margin: 20px 0;     
+    object-fit: cover;  
+    border: 2px solid rgb(138, 6, 6); 
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.content p {
+    margin-bottom: 20px; 
+}
+
+.content h1,
+.content p {
+    text-align: center;
+}
+
+.content h2,
+.content ul,
+.content ol {
+    text-align: left;       
+    margin-left: 0;         
+    padding-left: 20px;     
+    margin-bottom: 10px;    
+}
+
+.content ul, 
+.content ol {
+    text-align: left;  
+    margin-left: 0;    
+    padding-left: 20px; 
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url('fullmetal.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(177, 5, 5);
+}
+
+.content {
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.6); 
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
